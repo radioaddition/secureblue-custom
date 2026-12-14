@@ -10,3 +10,4 @@ modules:
     install:
       packages:
         - kvantum
+        - trivalent-qt6-ui
