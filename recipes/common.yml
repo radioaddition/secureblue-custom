@@ -31,11 +31,13 @@ modules:
         - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
       copr:
         - name: kylegospo/bazzite
-          chroot: fedora-44-x86_64
+          chroot: fedora-45-x86_64
         - name: ublue-os/staging
-          chroot: fedora-44-x86_64
+          chroot: fedora-45-x86_64
+        - name: ublue-os/packages
+          chroot: fedora-45-x86_64
         - name: yanqiyu/waydroid
-          chroot: fedora-44-x86_64
+          chroot: fedora-45-x86_64
       keys:
         - https://brave-browser-rpm-release.s3.brave.com/brave-core.asc
       nonfree: negativo17
@@ -44,6 +46,7 @@ modules:
       install-weak-deps: true
       packages:
         - android-tools
+        - bazaar
         - cronie-anacron
         - firewall-applet
         - fish

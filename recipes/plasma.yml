@@ -11,3 +11,4 @@ modules:
       packages:
         - kvantum
         - trivalent-qt6-ui
+        - krunner-bazaar
