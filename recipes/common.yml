@@ -52,6 +52,7 @@ modules:
         - fish
         - gamescope
         - neovim
+        - NetworkManager-tui
         - podman-compose
         - steam-devices
         - tailscale
